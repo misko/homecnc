@@ -70,6 +70,14 @@ The annotated PNG uses the original camera pixels with an opacity mask from the 
 
 </details>
 
+### Center-position webcam reference
+
+![OX at the center of XY travel with the spindle body in pink, Y rail in cyan and X gantry in gold](docs/xy-center-2026-12-02-annotated.png)
+
+The OX moved from the maximum corner to the center with `G53 G1 X390 Y360 F1200`. At 6:57:46 p.m. Pacific on December 2, 2026, CNCjs reported **X 390, Y 360, Z 0 mm** in both machine and G54 work coordinates immediately before and after the webcam request. Both readings showed zero velocity and the spindle off. After capture, TinyG read back the previous G0 motion mode and F0 feed setting. [Capture readings](evidence/2026-12-02/xy-center-webcam.json)
+
+The annotation uses the original 1280 × 720 camera pixels with the background removed. In the indexed mask, **(508, 199)** marks the spindle body (1, pink), **(382, 90)** the Y rail (2, cyan), and **(828, 445)** the X gantry (3, gold). Coordinates are measured from the upper-left corner. [Original webcam frame](docs/xy-center-2026-12-02.jpg) · [Transparent annotated image](docs/xy-center-2026-12-02-annotated.png) · [Indexed pixel mask](docs/xy-center-2026-12-02-mask.png)
+
 ## Shop records
 
 | Record | What it contains |
