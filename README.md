@@ -51,7 +51,7 @@ From the operator’s side, the intended spindle motion is **X+ right, Y+ away, 
 | 3 | X | 60 mm | 8 | 0 |
 | 4 | Z | 8 mm | 4 | 1 |
 
-All four motors have power mode 2 (energized during a machining cycle), with a shared `mt=900` second idle timeout. Support the Z assembly if removing power could let it drop. G54 read zero on all axes at capture. The operator established XY travel of **X 0–780 mm and Y 0–720 mm** from machine zero. TinyG stores these maxima in `xtm` and `ytm`. At the [far corner](evidence/2026-12-02/xy-maximum.json), the controller reported X 780, Y 720 mm. Z is configured for 0–75 mm. Soft limits are off, so the controller can accept moves beyond these values. See [controller capture notes](configs/tinyg/README.md).
+All four motors have power mode 2 (energized during a machining cycle), with a shared `mt=900` second idle timeout. Support the Z assembly if removing power could let it drop. G54 read zero on all axes at capture. The operator established XY travel of **X 0–780 mm and Y 0–720 mm** from machine zero. TinyG stores these maxima in `xtm` and `ytm`. At the [far corner](evidence/2026-12-02/xy-maximum.json), the controller reported X 780, Y 720 mm. XY soft limits are enabled. An out-of-bounds jog or job move raises a soft-limit alarm when the affected axis has a valid machine reference. Re-establish the XY machine reference after a reset or loss of position. Z is unrestricted pending measurement with a bit installed. Its former 0–75 mm range is recorded in Git. See [controller capture notes](configs/tinyg/README.md).
 
 ## Shop records
 
