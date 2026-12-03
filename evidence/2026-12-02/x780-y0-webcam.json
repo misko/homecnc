@@ -1,0 +1,42 @@
+{
+  "before": {
+    "observed_at": "2026-12-03T03:06:41.489Z",
+    "board_id": "5X0850-TMH",
+    "units": "G21",
+    "coordinate_system": "G54",
+    "machine_position_mm": {
+      "x": 780,
+      "y": 0,
+      "z": 0
+    },
+    "work_position_mm": {
+      "x": 780,
+      "y": 0,
+      "z": 0
+    },
+    "velocity": 0,
+    "spindle": "M5",
+    "workflow": "idle"
+  },
+  "webcam_request_started": "2026-12-03T03:06:41.489Z",
+  "webcam_response_received": "2026-12-03T03:06:41.685Z",
+  "after": {
+    "observed_at": "2026-12-03T03:06:41.707Z",
+    "board_id": "5X0850-TMH",
+    "units": "G21",
+    "coordinate_system": "G54",
+    "machine_position_mm": {
+      "x": 780,
+      "y": 0,
+      "z": 0
+    },
+    "work_position_mm": {
+      "x": 780,
+      "y": 0,
+      "z": 0
+    },
+    "velocity": 0,
+    "spindle": "M5",
+    "workflow": "idle"
+  }
+}

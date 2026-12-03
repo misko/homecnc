@@ -78,6 +78,17 @@ The OX moved from the maximum corner to the center with `G53 G1 X390 Y360 F1200`
 
 The annotation uses the original 1280 × 720 camera pixels with the background removed. In the indexed mask, **(508, 199)** marks the spindle body (1, pink), **(382, 90)** the Y rail (2, cyan), and **(828, 445)** the X gantry (3, gold). Coordinates are measured from the upper-left corner. [Original webcam frame](docs/xy-center-2026-12-02.jpg) · [Transparent annotated image](docs/xy-center-2026-12-02-annotated.png) · [Indexed pixel mask](docs/xy-center-2026-12-02-mask.png)
 
+### X780 Y0 and X0 Y720 webcam references
+
+On December 2, 2026, CNCjs reported the coordinates below in both machine and G54 work coordinates immediately before and after each photo. All four readings showed zero velocity and the spindle off.
+
+| Position (mm) | Capture time (Pacific) | Reference files |
+|---|---|---|
+| **X 780, Y 0, Z 0** | 7:06:41 p.m. | [Annotated PNG](docs/x780-y0-2026-12-02-annotated.png) · [Original JPEG](docs/x780-y0-2026-12-02.jpg) · [Indexed mask](docs/x780-y0-2026-12-02-mask.png) · [CNCjs readings](evidence/2026-12-02/x780-y0-webcam.json) |
+| **X 0, Y 720, Z 0** | 7:08:03 p.m. | [Annotated PNG](docs/x0-y720-2026-12-02-annotated.png) · [Original JPEG](docs/x0-y720-2026-12-02.jpg) · [Indexed mask](docs/x0-y720-2026-12-02-mask.png) · [CNCjs readings](evidence/2026-12-02/x0-y720-webcam.json) |
+
+The X780 Y0 frame shows the carriage and wiring at the lower-left edge. The spindle body is outside the frame, so its mask contains no spindle pixels (class 1). The X gantry is marked at **(90, 380)**. At X0 Y720, part of the spindle body is visible at **(881, 22)** and the X gantry is marked at **(1105, 175)**. Both images mark the same fixed Y rail at **(620, 66)**. Pixel coordinates start at the upper left of each 1280 × 720 frame.
+
 ## Shop records
 
 | Record | What it contains |
