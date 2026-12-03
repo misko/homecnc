@@ -16,6 +16,10 @@ Open [CNCjs on the shop network](https://192.168.1.185:8000/) and sign in with t
 
 ## Axes, holding torque and work zero
 
+![Shop webcam view of the OX at the operator-confirmed work zero](docs/work-zero-2026-12-02.jpg)
+
+The webcam captured this reference on December 2, 2026 at 6:21:38 p.m. Pacific. Five seconds later, CNCjs displayed **X 0, Y 0, Z 0 mm** in both G54 work coordinates and machine coordinates. The photo records the gantry position for this setup. Re-establish the tool-tip datum at the workpiece when setting up a job.
+
 From the operator’s side, the intended spindle motion is **X+ right, Y+ away, Z+ up**. The operator observed X+ moving left before the December 3 change. Motor 3 polarity was reversed and read back on the controller. Physical X travel still needs an operator jog check. With the spindle off and clearance in both directions, select a 1 mm increment and check X+ once. Verify both XY directions and re-establish the work origin at the physical datum used in CAM before cutting.
 
 | TinyG output | Axis | Travel per motor revolution | Microsteps | Polarity (`po`) |
