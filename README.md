@@ -53,6 +53,23 @@ From the operator’s side, the intended spindle motion is **X+ right, Y+ away, 
 
 All four motors have power mode 2 (energized during a machining cycle), with a shared `mt=900` second idle timeout. Support the Z assembly if removing power could let it drop. G54 read zero on all axes at capture. The operator established XY travel of **X 0–780 mm and Y 0–720 mm** from machine zero. TinyG stores these maxima in `xtm` and `ytm`. At the [far corner](evidence/2026-12-02/xy-maximum.json), the controller reported X 780, Y 720 mm. XY soft limits are enabled. An out-of-bounds jog or job move raises a soft-limit alarm when the affected axis has a valid machine reference. Re-establish the XY machine reference after a reset or loss of position. Z is unrestricted pending measurement with a bit installed. Its former 0–75 mm range is recorded in Git. See [controller capture notes](configs/tinyg/README.md).
 
+### Maximum-position webcam reference
+
+![OX at maximum XY travel with the spindle body in pink, Y rail in cyan and X gantry in gold](docs/xy-maximum-2026-12-02-annotated.png)
+
+At the **X 780, Y 720 mm** corner on December 2, 2026 at 6:49:07 p.m. Pacific, CNCjs reported **X 780, Y 719.999, Z 0 mm** in both machine and G54 work coordinates immediately before and after the webcam request. Both readings showed zero velocity and the spindle off. [Capture readings](evidence/2026-12-02/xy-maximum-webcam.json)
+
+The mask uses the same 1280 × 720 grid and class indices as the zero reference. Sample pixels are **(1142, 536)** for the spindle body (1, pink), **(620, 66)** for the Y rail (2, cyan), and **(1105, 175)** for the X gantry (3, gold). [Original webcam frame](docs/xy-maximum-2026-12-02.jpg) · [Transparent annotated image](docs/xy-maximum-2026-12-02-annotated.png) · [Indexed pixel mask](docs/xy-maximum-2026-12-02-mask.png)
+
+<details>
+<summary>Maximum-frame background extraction</summary>
+
+The annotated PNG uses the original camera pixels with an opacity mask from the built-in image generator. The three colored regions were traced on the original pixel grid.
+
+> Background extraction for a pixel-registered CNC reference. The only edit target is this 1280x720 fixed webcam image at maximum XY travel. Isolate the original visible aluminum perimeter and bed crossbars, broad X gantry running diagonally down the right, upper fixed Y rail, actual cylindrical spindle and its bracket at the bottom-right including its nose, attached electronics and wiring. Remove the garage floor, all wood, workpiece boards, bottles, floor objects and items outside and between the rails so that these areas have genuine alpha transparency. Keep every part of the machine at its exact original screen position with the full 16:9 camera canvas, original scale, lens curvature, view, crop, colors, and shadows on the machine. No text, highlighting, invented bit, new geometry, bottom bars, extra parts, straightened rails or rearrangement. No drop shadow.
+
+</details>
+
 ## Shop records
 
 | Record | What it contains |
