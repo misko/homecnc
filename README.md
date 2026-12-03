@@ -16,7 +16,29 @@ Open [CNCjs on the shop network](https://192.168.1.185:8000/) and sign in with t
 
 ## Axes, holding torque and work zero
 
-![Shop webcam view of the OX at the operator-confirmed work zero](docs/work-zero-2026-12-02.jpg)
+![Zero-position webcam image with the spindle body in pink, Y rail in cyan and X gantry in gold](docs/work-zero-2026-12-02-annotated.png)
+
+[Original webcam frame](docs/work-zero-2026-12-02.jpg) · [Transparent annotated image](docs/work-zero-2026-12-02-annotated.png) · [Indexed pixel mask](docs/work-zero-2026-12-02-mask.png)
+
+All three images use the original **1280 × 720** pixel grid. Coordinates below start at the top-left corner, with x increasing rightward and y downward. The colored regions are hand-traced estimates of the visible surfaces. The operator identified the spindle body. Its cutter tip is obscured.
+
+| Mask index | Component | Color | Sample pixel (x, y) |
+|---:|---|---|---|
+| 0 | Unlabeled, including other machine parts and background | Transparent | — |
+| 1 | Spindle body | Pink `#F27CB0` | (110, 114) |
+| 2 | Y-axis side rail | Cyan `#45D5D8` | (620, 66) |
+| 3 | X-axis gantry beam | Gold `#FFBF52` | (85, 550) |
+
+<details>
+<summary>How the reference image was made</summary>
+
+The built-in image generator supplied a transparency mask. Its opacity was scaled to the original camera grid and refined at the edges. The visible hardware colors come from the original JPEG. The indexed PNG contains only the three traced regions and the unlabeled class, so callout text and leaders never enter the pixel labels.
+
+The background extraction used this prompt.
+
+> Image 1 is the edit target, a 1280x720 still from a fixed shop camera. Remove the wood, floor and workshop background to transparency, keeping only the visible OX CNC frame, carriage, electronics and attached wiring. Keep every visible rail, fastener, cable and motor in its original image position, scale, perspective, edge cropping and color. Same full 16:9 composition. Preserve cropped parts exactly as photographed. This is for technical pixel annotation, so do not invent a spindle or cutter, extend frame edges, straighten rails, crop, add labels, shift the hardware, or redesign anything. Transparent holes between rails.
+
+</details>
 
 The webcam captured this reference on December 2, 2026 at 6:21:38 p.m. Pacific. Five seconds later, CNCjs displayed **X 0, Y 0, Z 0 mm** in both G54 work coordinates and machine coordinates. The photo records the gantry position for this setup. Re-establish the tool-tip datum at the workpiece when setting up a job.
 
