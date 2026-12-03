@@ -1,0 +1,138 @@
+{
+  "events": [
+    {
+      "event": "serialport:open",
+      "controller": "TinyG",
+      "baud": 115200
+    }
+  ],
+  "writes": [
+    "{ej:1}\n",
+    "{jv:4}\n",
+    "{qv:1}\n",
+    "{sv:1}\n",
+    "{si:200}\n",
+    "{spe:n}\n",
+    "{spd:n}\n",
+    "{spc:n}\n",
+    "{sps:n}\n",
+    "{com:n}\n",
+    "{cof:n}\n",
+    "{sr:{stat:t,line:t,vel:t,feed:t,unit:t,coor:t,momo:t,plan:t,path:t,dist:t,admo:t,frmo:t,tool:t,posx:t,posy:t,posz:t,posa:t,posb:t,posc:t,mpox:t,mpoy:t,mpoz:t,mpoa:t,mpob:t,mpoc:t,tofx:t,tofy:t,tofz:t,tofa:t,tofb:t,tofc:t}}\n",
+    "{sys:n}\n",
+    "{mt:n}\n",
+    "{pwr:n}\n",
+    "{qr:n}\n",
+    "{sr:n}\n"
+  ],
+  "reads": [
+    "{\"r\":{\"ej\":1},\"f\":[1,0,7,2003]}",
+    "{\"r\":{\"jv\":4},\"f\":[1,0,7,7333]}",
+    "{\"r\":{\"qv\":1},\"f\":[1,0,7,6003]}",
+    "{\"r\":{\"sv\":1},\"f\":[1,0,7,9250]}",
+    "{\"r\":{\"si\":200},\"f\":[1,0,9,5286]}",
+    "{\"r\":{\"spe\":null},\"f\":[1,100,8,8836]}",
+    "error:100 (Unrecognized command or config name)",
+    "{\"r\":{\"spd\":null},\"f\":[1,100,8,6786]}",
+    "error:100 (Unrecognized command or config name)",
+    "{\"r\":{\"spc\":null},\"f\":[1,100,8,4736]}",
+    "error:100 (Unrecognized command or config name)",
+    "{\"r\":{\"sps\":null},\"f\":[1,100,8,704]}",
+    "error:100 (Unrecognized command or config name)",
+    "{\"r\":{\"com\":null},\"f\":[1,100,8,2342]}",
+    "error:100 (Unrecognized command or config name)",
+    "{\"r\":{\"cof\":null},\"f\":[1,100,8,4826]}",
+    "error:100 (Unrecognized command or config name)",
+    "{\"r\":{\"sr\":{\"stat\":true,\"line\":true,\"vel\":true,\"feed\":true,\"unit\":true,\"coor\":true,\"momo\":true,\"plan\":true,\"path\":true,\"dist\":true,\"admo\":true}},\"f\":[1,100,223,1499]}",
+    "error:100 (Unrecognized command or config name)",
+    "{\"r\":{\"sys\":{\"fb\":440.20,\"fv\":0.970,\"hp\":1,\"hv\":8,\"id\":\"5X0850-TMH\",\"ja\":2000000,\"ct\":0.0100,\"sl\":0,\"st\":1,\"mt\":10.00,\"ej\":1,\"jv\":4,\"js\":1,\"tv\":1,\"qv\":1,\"sv\":1,\"si\":200,\"ec\":0,\"ee\":0,\"ex\":1,\"baud\":5,\"net\":0,\"gpl\":0,\"gun\":1,\"gco\":1,\"gpa\":2,\"gdi\":0}},\"f\":[1,0,8,4346]}",
+    "{\"r\":{\"mt\":10.00},\"f\":[1,0,7,4004]}",
+    "{\"r\":{\"pwr\":{\"1\":0,\"2\":0,\"3\":0,\"4\":0}},\"f\":[1,0,8,9987]}",
+    "{\"r\":{\"qr\":32},\"f\":[1,0,7,7766]}",
+    "{\"r\":{\"sr\":{\"posx\":-360.000,\"posy\":-230.000,\"posz\":0.000,\"posa\":0.000,\"feed\":0.00,\"vel\":0.00,\"unit\":1,\"coor\":1,\"dist\":0,\"frmo\":1,\"stat\":1}},\"f\":[1,0,7,3004]}"
+  ],
+  "settings": {
+    "fb": 440.2,
+    "fbs": "",
+    "fbc": "",
+    "fv": 0.97,
+    "hp": 1,
+    "hv": 8,
+    "id": "5X0850-TMH",
+    "mfo": 1,
+    "mto": 1,
+    "sso": 1,
+    "ja": 2000000,
+    "ct": 0.01,
+    "sl": 0,
+    "st": 1,
+    "mt": 10,
+    "ej": 1,
+    "jv": 4,
+    "js": 1,
+    "tv": 1,
+    "qv": 1,
+    "sv": 1,
+    "si": 200,
+    "ec": 0,
+    "ee": 0,
+    "ex": 1,
+    "baud": 5,
+    "net": 0,
+    "gpl": 0,
+    "gun": 1,
+    "gco": 1,
+    "gpa": 2,
+    "gdi": 0
+  },
+  "state": {
+    "mt": 10,
+    "pwr": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "qr": 32,
+    "sr": {
+      "machineState": 1,
+      "velocity": 0,
+      "line": true,
+      "feedrate": 0,
+      "mpos": {
+        "x": "0.000",
+        "y": "0.000",
+        "z": "0.000"
+      },
+      "wpos": {
+        "x": -360,
+        "y": -230,
+        "z": 0,
+        "a": 0
+      },
+      "modal": {
+        "motion": "",
+        "wcs": "G54",
+        "plane": "",
+        "units": "G21",
+        "distance": "G90",
+        "feedrate": "G94",
+        "path": "",
+        "spindle": "",
+        "coolant": "",
+        "arcdistance": ""
+      },
+      "tool": 0,
+      "tlo": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "spe": 0,
+      "spd": 0,
+      "spc": 0,
+      "sps": 0
+    }
+  },
+  "end": "serial port closed"
+}

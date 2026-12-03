@@ -1,0 +1,51 @@
+{
+  "binaries":
+  [
+    {
+      "name" : "tinyg-master-440.20",
+      "version" : "440.20",
+      "branch" : "master",
+      "sum" : "50975083d9bf9318eb81532d165931e27ce8e589"
+    },
+    {
+      "name" : "tinyg-master-440.19",
+      "version" : "440.19",
+      "branch" : "master-candidate",
+      "sum" : "0c32d212584a7d77f09676a1d64548b6baf734fe"
+    },
+    {
+      "name" : "tinyg-edge-449.01",
+      "version" : "449.01",
+      "branch" : "edge",
+      "sum" : "f15e1632b0a91d07b6a24fc4dee81532e2a11ccd"
+    }
+  ],
+
+  "COMMENT-000": "This is the bootloader.",
+  "bootloader":
+  {
+    "name" : "xboot",
+    "version" : "0.1",
+    "sum" : "e3d20a76134e971266ffd62de2f2a8f7e097f214"
+  },
+
+  "COMMENT-001": "Fuses are in a specific order, 0 through 5. 3 is null since it's not programmed!!",
+  "fuses":
+    [
+      "0xFF",
+      "0x00",
+      "0xBE",
+      null,
+      "0xFE",
+      "0xEB"
+    ],
+
+  "COMMENT-002": "Types of supported hardware programmers, and their AVRDude names",
+  "programmers":
+  [
+    {
+      "name": "AVR ISP MKII",
+      "avrdude_name" : "avrisp2"
+    }
+  ]
+}

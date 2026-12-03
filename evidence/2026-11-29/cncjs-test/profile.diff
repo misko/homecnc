@@ -1,0 +1,27 @@
+--- a/dist/cncjs/server/controllers/TinyG/TinyGController.js
++++ b/dist/cncjs/server/controllers/TinyG/TinyGController.js
+@@ -202,6 +202,15 @@
+       throw new Error('engine must be specified');
+     }
+     this.engine = engine;
++    // Temporary qualification profile for this specific OX, TinyG v8 build 440.20.
++    const ox440 = options.port === '/dev/serial/by-id/usb-FTDI_FT230X_Basic_UART_DN00W958-if00-port0';
++    if (ox440) {
++      this.sr = {
++        stat: true, posx: true, posy: true, posz: true,
++        mpox: true, mpoy: true, mpoz: true, unit: true,
++        coor: true, dist: true, vel: true
++      };
++    }
+     var _options = _objectSpread({}, options),
+       _port = _options.port,
+       baudrate = _options.baudrate,
+@@ -219,6 +228,8 @@
+       path: _port,
+       baudRate: baudrate,
+       rtscts: rtscts,
++      xon: ox440,
++      xoff: ox440,
+       writeFilter: function writeFilter(data) {
+         return data;
+       }

@@ -1,0 +1,26 @@
+{
+  "image": "tinyg-450.06.hex",
+  "file_bytes": 479776,
+  "sha256": "d8f145199f0494dfe4003607b9a281bdd1aa34fd8cbd4960904a3d0a92003c78",
+  "programmed_bytes": 170568,
+  "hex_records_by_type": {
+    "0": 10661,
+    "2": 2,
+    "1": 1
+  },
+  "program_flash_inclusive": [
+    [
+      "0x00000",
+      "0x29A47"
+    ]
+  ],
+  "bootloader_start": "0x30000",
+  "decoded_application_sha256": "d3067ad2d391313a6795c21d7dad1754e784f55d503002ed74d1bafdd901aa12",
+  "tag_commit": "0d8589e55080be6897364bbe0adea40421bd0981",
+  "release": "https://github.com/synthetos/TinyG/releases/tag/450.06",
+  "image_source": "https://github.com/synthetos/TinyG/releases/download/450.06/tinyg-450.06.hex",
+  "published_sha256_source": "https://github.com/synthetos/TinyG/releases/download/450.06/SHA256SUMS",
+  "asset_digests_source": "https://github.com/synthetos/TinyG/releases/expanded_assets/450.06",
+  "release_size_source": "https://github.com/synthetos/TinyG/releases/download/450.06/size.txt",
+  "verification": "All file digests matched release assets and checksums; all Intel HEX record lengths and checksums passed, single EOF; no overlaps or data outside application flash; GNU objcopy decoded exactly the same bytes; byte count matches release size.txt."
+}

@@ -1,0 +1,26 @@
+--- a/dist/cncjs/server/controllers/TinyG/TinyGController.js
++++ b/dist/cncjs/server/controllers/TinyG/TinyGController.js
+@@ -214,11 +214,23 @@
+       pin: pin
+     });
+ 
++    // Use TinyG's configured XON/XOFF for this OX and either Linux name for its FTDI port.
++    const oxPort = '/dev/serial/by-id/usb-FTDI_FT230X_Basic_UART_DN00W958-if00-port0';
++    let oxDevice;
++    try {
++      oxDevice = require('fs').realpathSync(oxPort);
++    } catch (error) {
++      if (error.code !== 'ENOENT') throw error;
++    }
++    const useOxFlowControl = _port === oxPort || _port === oxDevice;
++
+     // Connection
+     this.connection = new _SerialConnection["default"]({
+       path: _port,
+       baudRate: baudrate,
+       rtscts: rtscts,
++      xon: useOxFlowControl,
++      xoff: useOxFlowControl,
+       writeFilter: function writeFilter(data) {
+         return data;
+       }

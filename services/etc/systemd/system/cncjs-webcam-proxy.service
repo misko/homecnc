@@ -1,0 +1,14 @@
+[Unit]
+Description=Access control for the CNCjs webcam
+After=cncjs-webcam.service
+
+[Service]
+DynamicUser=yes
+LoadCredential=stream-token:/etc/cncjs/webcam-token
+ExecStart=/opt/cncjs/bin/node /etc/cncjs/webcam-proxy.cjs
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

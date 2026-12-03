@@ -1,0 +1,1890 @@
+{
+  "profile": "stock",
+  "started": "2026-11-30T00:47:32.812Z",
+  "transport": "CNCjs Socket.IO",
+  "events": [
+    {
+      "ms": 89,
+      "phase": "startup",
+      "type": "serialport:open",
+      "detail": {
+        "controller": "TinyG",
+        "baud": 115200
+      }
+    }
+  ],
+  "writes": [
+    {
+      "ms": 99,
+      "phase": "startup",
+      "line": "{ej:1}\n"
+    },
+    {
+      "ms": 99,
+      "phase": "startup",
+      "line": "{jv:4}\n"
+    },
+    {
+      "ms": 100,
+      "phase": "startup",
+      "line": "{qv:1}\n"
+    },
+    {
+      "ms": 100,
+      "phase": "startup",
+      "line": "{sv:1}\n"
+    },
+    {
+      "ms": 100,
+      "phase": "startup",
+      "line": "{si:200}\n"
+    },
+    {
+      "ms": 197,
+      "phase": "startup",
+      "line": "{spe:n}\n"
+    },
+    {
+      "ms": 299,
+      "phase": "startup",
+      "line": "{spd:n}\n"
+    },
+    {
+      "ms": 399,
+      "phase": "startup",
+      "line": "{spc:n}\n"
+    },
+    {
+      "ms": 501,
+      "phase": "startup",
+      "line": "{sps:n}\n"
+    },
+    {
+      "ms": 602,
+      "phase": "startup",
+      "line": "{com:n}\n"
+    },
+    {
+      "ms": 703,
+      "phase": "startup",
+      "line": "{cof:n}\n"
+    },
+    {
+      "ms": 904,
+      "phase": "startup",
+      "line": "{sr:{stat:t,line:t,vel:t,feed:t,unit:t,coor:t,momo:t,plan:t,path:t,dist:t,admo:t,frmo:t,tool:t,posx:t,posy:t,posz:t,posa:t,posb:t,posc:t,mpox:t,mpoy:t,mpoz:t,mpoa:t,mpob:t,mpoc:t,spc:t,sps:t,com:t,cof:t,tofx:t,tofy:t,tofz:t,tofa:t,tofb:t,tofc:t}}\n"
+    },
+    {
+      "ms": 906,
+      "phase": "startup",
+      "line": "{sys:n}\n"
+    },
+    {
+      "ms": 906,
+      "phase": "startup",
+      "line": "{mt:n}\n"
+    },
+    {
+      "ms": 906,
+      "phase": "startup",
+      "line": "{pwr:n}\n"
+    },
+    {
+      "ms": 906,
+      "phase": "startup",
+      "line": "{qr:n}\n"
+    },
+    {
+      "ms": 906,
+      "phase": "startup",
+      "line": "{sr:n}\n"
+    },
+    {
+      "ms": 6576,
+      "phase": "poll",
+      "line": "{\"sr\":null}\n"
+    },
+    {
+      "ms": 6636,
+      "phase": "poll",
+      "line": "{\"qr\":null}\n"
+    },
+    {
+      "ms": 6646,
+      "phase": "poll",
+      "line": "{\"mpox\":null}\n"
+    },
+    {
+      "ms": 6667,
+      "phase": "poll",
+      "line": "{\"mpoy\":null}\n"
+    },
+    {
+      "ms": 6678,
+      "phase": "poll",
+      "line": "{\"mpoz\":null}\n"
+    },
+    {
+      "ms": 6698,
+      "phase": "poll",
+      "line": "{\"spe\":null}\n"
+    },
+    {
+      "ms": 6798,
+      "phase": "poll",
+      "line": "{\"sr\":null}\n"
+    },
+    {
+      "ms": 6849,
+      "phase": "poll",
+      "line": "{\"qr\":null}\n"
+    },
+    {
+      "ms": 6869,
+      "phase": "poll",
+      "line": "{\"mpox\":null}\n"
+    },
+    {
+      "ms": 6880,
+      "phase": "poll",
+      "line": "{\"mpoy\":null}\n"
+    },
+    {
+      "ms": 6901,
+      "phase": "poll",
+      "line": "{\"mpoz\":null}\n"
+    },
+    {
+      "ms": 6920,
+      "phase": "poll",
+      "line": "{\"spe\":null}\n"
+    },
+    {
+      "ms": 7011,
+      "phase": "poll",
+      "line": "{\"sr\":null}\n"
+    },
+    {
+      "ms": 7061,
+      "phase": "poll",
+      "line": "{\"qr\":null}\n"
+    },
+    {
+      "ms": 7083,
+      "phase": "poll",
+      "line": "{\"mpox\":null}\n"
+    },
+    {
+      "ms": 7094,
+      "phase": "poll",
+      "line": "{\"mpoy\":null}\n"
+    },
+    {
+      "ms": 7115,
+      "phase": "poll",
+      "line": "{\"mpoz\":null}\n"
+    },
+    {
+      "ms": 7126,
+      "phase": "poll",
+      "line": "{\"spe\":null}\n"
+    },
+    {
+      "ms": 7227,
+      "phase": "poll",
+      "line": "{\"sr\":null}\n"
+    },
+    {
+      "ms": 7278,
+      "phase": "poll",
+      "line": "{\"qr\":null}\n"
+    },
+    {
+      "ms": 7298,
+      "phase": "poll",
+      "line": "{\"mpox\":null}\n"
+    },
+    {
+      "ms": 7318,
+      "phase": "poll",
+      "line": "{\"mpoy\":null}\n"
+    },
+    {
+      "ms": 7329,
+      "phase": "poll",
+      "line": "{\"mpoz\":null}\n"
+    },
+    {
+      "ms": 7348,
+      "phase": "poll",
+      "line": "{\"spe\":null}\n"
+    },
+    {
+      "ms": 7438,
+      "phase": "poll",
+      "line": "{\"sr\":null}\n"
+    },
+    {
+      "ms": 7489,
+      "phase": "poll",
+      "line": "{\"qr\":null}\n"
+    },
+    {
+      "ms": 7509,
+      "phase": "poll",
+      "line": "{\"mpox\":null}\n"
+    },
+    {
+      "ms": 7518,
+      "phase": "poll",
+      "line": "{\"mpoy\":null}\n"
+    },
+    {
+      "ms": 7538,
+      "phase": "poll",
+      "line": "{\"mpoz\":null}\n"
+    },
+    {
+      "ms": 7558,
+      "phase": "poll",
+      "line": "{\"spe\":null}\n"
+    },
+    {
+      "ms": 7649,
+      "phase": "poll",
+      "line": "{\"sr\":null}\n"
+    },
+    {
+      "ms": 7701,
+      "phase": "poll",
+      "line": "{\"qr\":null}\n"
+    },
+    {
+      "ms": 7722,
+      "phase": "poll",
+      "line": "{\"mpox\":null}\n"
+    },
+    {
+      "ms": 7732,
+      "phase": "poll",
+      "line": "{\"mpoy\":null}\n"
+    },
+    {
+      "ms": 7753,
+      "phase": "poll",
+      "line": "{\"mpoz\":null}\n"
+    },
+    {
+      "ms": 7764,
+      "phase": "poll",
+      "line": "{\"spe\":null}\n"
+    },
+    {
+      "ms": 7866,
+      "phase": "poll",
+      "line": "{\"sr\":null}\n"
+    },
+    {
+      "ms": 7916,
+      "phase": "poll",
+      "line": "{\"qr\":null}\n"
+    },
+    {
+      "ms": 7936,
+      "phase": "poll",
+      "line": "{\"mpox\":null}\n"
+    },
+    {
+      "ms": 7956,
+      "phase": "poll",
+      "line": "{\"mpoy\":null}\n"
+    },
+    {
+      "ms": 7966,
+      "phase": "poll",
+      "line": "{\"mpoz\":null}\n"
+    },
+    {
+      "ms": 7986,
+      "phase": "poll",
+      "line": "{\"spe\":null}\n"
+    },
+    {
+      "ms": 8076,
+      "phase": "poll",
+      "line": "{\"sr\":null}\n"
+    },
+    {
+      "ms": 8127,
+      "phase": "poll",
+      "line": "{\"qr\":null}\n"
+    },
+    {
+      "ms": 8147,
+      "phase": "poll",
+      "line": "{\"mpox\":null}\n"
+    },
+    {
+      "ms": 8157,
+      "phase": "poll",
+      "line": "{\"mpoy\":null}\n"
+    },
+    {
+      "ms": 8178,
+      "phase": "poll",
+      "line": "{\"mpoz\":null}\n"
+    },
+    {
+      "ms": 8198,
+      "phase": "poll",
+      "line": "{\"spe\":null}\n"
+    },
+    {
+      "ms": 8289,
+      "phase": "poll",
+      "line": "{\"sr\":null}\n"
+    },
+    {
+      "ms": 8339,
+      "phase": "poll",
+      "line": "{\"qr\":null}\n"
+    },
+    {
+      "ms": 8359,
+      "phase": "poll",
+      "line": "{\"mpox\":null}\n"
+    },
+    {
+      "ms": 8369,
+      "phase": "poll",
+      "line": "{\"mpoy\":null}\n"
+    },
+    {
+      "ms": 8390,
+      "phase": "poll",
+      "line": "{\"mpoz\":null}\n"
+    },
+    {
+      "ms": 8410,
+      "phase": "poll",
+      "line": "{\"spe\":null}\n"
+    },
+    {
+      "ms": 8501,
+      "phase": "poll",
+      "line": "{\"sr\":null}\n"
+    },
+    {
+      "ms": 8551,
+      "phase": "poll",
+      "line": "{\"qr\":null}\n"
+    },
+    {
+      "ms": 8571,
+      "phase": "poll",
+      "line": "{\"mpox\":null}\n"
+    },
+    {
+      "ms": 8581,
+      "phase": "poll",
+      "line": "{\"mpoy\":null}\n"
+    },
+    {
+      "ms": 8601,
+      "phase": "poll",
+      "line": "{\"mpoz\":null}\n"
+    },
+    {
+      "ms": 8621,
+      "phase": "poll",
+      "line": "{\"spe\":null}\n"
+    }
+  ],
+  "reads": [
+    {
+      "ms": 108,
+      "phase": "startup",
+      "line": "{\"r\":{\"ej\":1},\"f\":[2,0,7]}"
+    },
+    {
+      "ms": 110,
+      "phase": "startup",
+      "line": "{\"r\":{\"jv\":4},\"f\":[2,0,7]}"
+    },
+    {
+      "ms": 122,
+      "phase": "startup",
+      "line": "{\"r\":{\"qv\":1},\"f\":[2,0,7]}"
+    },
+    {
+      "ms": 154,
+      "phase": "startup",
+      "line": "{\"r\":{\"sv\":1},\"f\":[2,0,7]}"
+    },
+    {
+      "ms": 155,
+      "phase": "startup",
+      "line": "{\"r\":{\"si\":200},\"f\":[2,0,9]}"
+    },
+    {
+      "ms": 202,
+      "phase": "startup",
+      "line": "{\"r\":{\"spe\":0},\"f\":[2,0,8]}"
+    },
+    {
+      "ms": 314,
+      "phase": "startup",
+      "line": "{\"r\":{\"spd\":0},\"f\":[2,0,8]}"
+    },
+    {
+      "ms": 410,
+      "phase": "startup",
+      "line": "{\"r\":{\"spc\":0},\"f\":[2,0,8]}"
+    },
+    {
+      "ms": 506,
+      "phase": "startup",
+      "line": "{\"r\":{\"sps\":0.000},\"f\":[2,0,8]}"
+    },
+    {
+      "ms": 618,
+      "phase": "startup",
+      "line": "{\"r\":{\"com\":0},\"f\":[2,0,8]}"
+    },
+    {
+      "ms": 715,
+      "phase": "startup",
+      "line": "{\"r\":{\"cof\":0},\"f\":[2,0,8]}"
+    },
+    {
+      "ms": 1953,
+      "phase": "startup",
+      "line": "{\"r\":{\"sr\":{\"stat\":true,\"line\":true,\"vel\":true,\"feed\":true,\"unit\":true,\"coor\":true,\"momo\":true,\"plan\":true,\"path\":true,\"dist\":true,\"admo\":true,\"frmo\":true,\"tool\":true,\"posx\":true,\"posy\":true,\"posz\":true,\"posa\":true,\"posb\":true,\"posc\":true,\"mpox\":true,\"mpoy\":true,\"mpoz\":true,\"mpoa\":true,\"mpob\":true,\"mpoc\":true,\"spc\":true,\"sps\":true,\"com\":true,\"cof\":true}},\"f\":[2,0,247]}"
+    },
+    {
+      "ms": 1997,
+      "phase": "startup",
+      "line": "{\"r\":{\"sys\":{\"fb\":450.06,\"fv\":0.970,\"hp\":1,\"hv\":8,\"id\":\"5X0850-TMH\",\"ja\":2000000,\"ct\":0.0100,\"sl\":0,\"st\":1,\"mt\":10.00,\"ej\":1,\"jv\":4,\"js\":1,\"tv\":1,\"qv\":1,\"sv\":1,\"si\":200,\"ec\":0,\"ee\":0,\"ex\":1,\"rxm\":0,\"baud\":5,\"gpl\":0,\"gun\":1,\"gco\":1,\"gpa\":2,\"gdi\":0,\"spep\":1,\"spdp\":0,\"prbp\":0,\"os\":0}},\"f\":[2,0,8]}"
+    },
+    {
+      "ms": 2050,
+      "phase": "startup",
+      "line": "{\"sr\":{\"stat\":1,\"line\":0,\"vel\":0.00,\"feed\":0.00,\"unit\":1,\"coor\":1,\"momo\":4,\"plan\":0,\"path\":2,\"dist\":0,\"admo\":1,\"frmo\":1,\"tool\":0,\"posx\":-360.000,\"posy\":-230.000,\"posz\":0.000,\"posa\":0.000,\"posb\":0.000,\"posc\":0.000,\"mpox\":0.000,\"mpoy\":0.000,\"mpoz\":0.000,\"mpoa\":0.000,\"mpob\":0.000,\"mpoc\":0.000,\"spc\":0,\"sps\":0.000,\"com\":0,\"cof\":0}}"
+    },
+    {
+      "ms": 2052,
+      "phase": "startup",
+      "line": "{\"r\":{\"mt\":10.00},\"f\":[2,0,7]}"
+    },
+    {
+      "ms": 2052,
+      "phase": "startup",
+      "line": "{\"r\":{\"pwr\":{\"1\":1,\"2\":1,\"3\":1,\"4\":1}},\"f\":[2,0,8]}"
+    },
+    {
+      "ms": 2052,
+      "phase": "startup",
+      "line": "{\"r\":{\"qr\":32},\"f\":[2,0,7]}"
+    },
+    {
+      "ms": 2052,
+      "phase": "startup",
+      "line": "{\"r\":{\"sr\":{\"stat\":1,\"line\":0,\"vel\":0.00,\"feed\":0.00,\"unit\":1,\"coor\":1,\"momo\":4,\"plan\":0,\"path\":2,\"dist\":0,\"admo\":1,\"frmo\":1,\"tool\":0,\"posx\":-360.000,\"posy\":-230.000,\"posz\":0.000,\"posa\":0.000,\"posb\":0.000,\"posc\":0.000,\"mpox\":0.000,\"mpoy\":0.000,\"mpoz\":0.000,\"mpoa\":0.000,\"mpob\":0.000,\"mpoc\":0.000,\"spc\":0,\"sps\":0.000,\"com\":0,\"cof\":0}},\"f\":[2,0,7]}"
+    },
+    {
+      "ms": 6627,
+      "phase": "poll",
+      "line": "{\"r\":{\"sr\":{\"stat\":1,\"line\":0,\"vel\":0.00,\"feed\":0.00,\"unit\":1,\"coor\":1,\"momo\":4,\"plan\":0,\"path\":2,\"dist\":0,\"admo\":1,\"frmo\":1,\"tool\":0,\"posx\":-360.000,\"posy\":-230.000,\"posz\":0.000,\"posa\":0.000,\"posb\":0.000,\"posc\":0.000,\"mpox\":0.000,\"mpoy\":0.000,\"mpoz\":0.000,\"mpoa\":0.000,\"mpob\":0.000,\"mpoc\":0.000,\"spc\":0,\"sps\":0.000,\"com\":0,\"cof\":0}},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 6643,
+      "phase": "poll",
+      "line": "{\"r\":{\"qr\":32},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 6659,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpox\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 6676,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoy\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 6692,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoz\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 6708,
+      "phase": "poll",
+      "line": "{\"r\":{\"spe\":0},\"f\":[2,0,13]}"
+    },
+    {
+      "ms": 6847,
+      "phase": "poll",
+      "line": "{\"r\":{\"sr\":{\"stat\":1,\"line\":0,\"vel\":0.00,\"feed\":0.00,\"unit\":1,\"coor\":1,\"momo\":4,\"plan\":0,\"path\":2,\"dist\":0,\"admo\":1,\"frmo\":1,\"tool\":0,\"posx\":-360.000,\"posy\":-230.000,\"posz\":0.000,\"posa\":0.000,\"posb\":0.000,\"posc\":0.000,\"mpox\":0.000,\"mpoy\":0.000,\"mpoz\":0.000,\"mpoa\":0.000,\"mpob\":0.000,\"mpoc\":0.000,\"spc\":0,\"sps\":0.000,\"com\":0,\"cof\":0}},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 6863,
+      "phase": "poll",
+      "line": "{\"r\":{\"qr\":32},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 6879,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpox\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 6895,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoy\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 6911,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoz\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 6927,
+      "phase": "poll",
+      "line": "{\"r\":{\"spe\":0},\"f\":[2,0,13]}"
+    },
+    {
+      "ms": 7058,
+      "phase": "poll",
+      "line": "{\"r\":{\"sr\":{\"stat\":1,\"line\":0,\"vel\":0.00,\"feed\":0.00,\"unit\":1,\"coor\":1,\"momo\":4,\"plan\":0,\"path\":2,\"dist\":0,\"admo\":1,\"frmo\":1,\"tool\":0,\"posx\":-360.000,\"posy\":-230.000,\"posz\":0.000,\"posa\":0.000,\"posb\":0.000,\"posc\":0.000,\"mpox\":0.000,\"mpoy\":0.000,\"mpoz\":0.000,\"mpoa\":0.000,\"mpob\":0.000,\"mpoc\":0.000,\"spc\":0,\"sps\":0.000,\"com\":0,\"cof\":0}},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 7074,
+      "phase": "poll",
+      "line": "{\"r\":{\"qr\":32},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 7090,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpox\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7106,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoy\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7122,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoz\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7138,
+      "phase": "poll",
+      "line": "{\"r\":{\"spe\":0},\"f\":[2,0,13]}"
+    },
+    {
+      "ms": 7277,
+      "phase": "poll",
+      "line": "{\"r\":{\"sr\":{\"stat\":1,\"line\":0,\"vel\":0.00,\"feed\":0.00,\"unit\":1,\"coor\":1,\"momo\":4,\"plan\":0,\"path\":2,\"dist\":0,\"admo\":1,\"frmo\":1,\"tool\":0,\"posx\":-360.000,\"posy\":-230.000,\"posz\":0.000,\"posa\":0.000,\"posb\":0.000,\"posc\":0.000,\"mpox\":0.000,\"mpoy\":0.000,\"mpoz\":0.000,\"mpoa\":0.000,\"mpob\":0.000,\"mpoc\":0.000,\"spc\":0,\"sps\":0.000,\"com\":0,\"cof\":0}},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 7293,
+      "phase": "poll",
+      "line": "{\"r\":{\"qr\":32},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 7309,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpox\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7325,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoy\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7342,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoz\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7357,
+      "phase": "poll",
+      "line": "{\"r\":{\"spe\":0},\"f\":[2,0,13]}"
+    },
+    {
+      "ms": 7487,
+      "phase": "poll",
+      "line": "{\"r\":{\"sr\":{\"stat\":1,\"line\":0,\"vel\":0.00,\"feed\":0.00,\"unit\":1,\"coor\":1,\"momo\":4,\"plan\":0,\"path\":2,\"dist\":0,\"admo\":1,\"frmo\":1,\"tool\":0,\"posx\":-360.000,\"posy\":-230.000,\"posz\":0.000,\"posa\":0.000,\"posb\":0.000,\"posc\":0.000,\"mpox\":0.000,\"mpoy\":0.000,\"mpoz\":0.000,\"mpoa\":0.000,\"mpob\":0.000,\"mpoc\":0.000,\"spc\":0,\"sps\":0.000,\"com\":0,\"cof\":0}},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 7502,
+      "phase": "poll",
+      "line": "{\"r\":{\"qr\":32},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 7518,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpox\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7534,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoy\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7550,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoz\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7566,
+      "phase": "poll",
+      "line": "{\"r\":{\"spe\":0},\"f\":[2,0,13]}"
+    },
+    {
+      "ms": 7697,
+      "phase": "poll",
+      "line": "{\"r\":{\"sr\":{\"stat\":1,\"line\":0,\"vel\":0.00,\"feed\":0.00,\"unit\":1,\"coor\":1,\"momo\":4,\"plan\":0,\"path\":2,\"dist\":0,\"admo\":1,\"frmo\":1,\"tool\":0,\"posx\":-360.000,\"posy\":-230.000,\"posz\":0.000,\"posa\":0.000,\"posb\":0.000,\"posc\":0.000,\"mpox\":0.000,\"mpoy\":0.000,\"mpoz\":0.000,\"mpoa\":0.000,\"mpob\":0.000,\"mpoc\":0.000,\"spc\":0,\"sps\":0.000,\"com\":0,\"cof\":0}},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 7712,
+      "phase": "poll",
+      "line": "{\"r\":{\"qr\":32},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 7729,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpox\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7744,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoy\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7761,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoz\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7776,
+      "phase": "poll",
+      "line": "{\"r\":{\"spe\":0},\"f\":[2,0,13]}"
+    },
+    {
+      "ms": 7915,
+      "phase": "poll",
+      "line": "{\"r\":{\"sr\":{\"stat\":1,\"line\":0,\"vel\":0.00,\"feed\":0.00,\"unit\":1,\"coor\":1,\"momo\":4,\"plan\":0,\"path\":2,\"dist\":0,\"admo\":1,\"frmo\":1,\"tool\":0,\"posx\":-360.000,\"posy\":-230.000,\"posz\":0.000,\"posa\":0.000,\"posb\":0.000,\"posc\":0.000,\"mpox\":0.000,\"mpoy\":0.000,\"mpoz\":0.000,\"mpoa\":0.000,\"mpob\":0.000,\"mpoc\":0.000,\"spc\":0,\"sps\":0.000,\"com\":0,\"cof\":0}},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 7932,
+      "phase": "poll",
+      "line": "{\"r\":{\"qr\":32},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 7947,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpox\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7963,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoy\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7979,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoz\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 7996,
+      "phase": "poll",
+      "line": "{\"r\":{\"spe\":0},\"f\":[2,0,13]}"
+    },
+    {
+      "ms": 8124,
+      "phase": "poll",
+      "line": "{\"r\":{\"sr\":{\"stat\":1,\"line\":0,\"vel\":0.00,\"feed\":0.00,\"unit\":1,\"coor\":1,\"momo\":4,\"plan\":0,\"path\":2,\"dist\":0,\"admo\":1,\"frmo\":1,\"tool\":0,\"posx\":-360.000,\"posy\":-230.000,\"posz\":0.000,\"posa\":0.000,\"posb\":0.000,\"posc\":0.000,\"mpox\":0.000,\"mpoy\":0.000,\"mpoz\":0.000,\"mpoa\":0.000,\"mpob\":0.000,\"mpoc\":0.000,\"spc\":0,\"sps\":0.000,\"com\":0,\"cof\":0}},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 8140,
+      "phase": "poll",
+      "line": "{\"r\":{\"qr\":32},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 8156,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpox\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 8172,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoy\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 8188,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoz\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 8204,
+      "phase": "poll",
+      "line": "{\"r\":{\"spe\":0},\"f\":[2,0,13]}"
+    },
+    {
+      "ms": 8336,
+      "phase": "poll",
+      "line": "{\"r\":{\"sr\":{\"stat\":1,\"line\":0,\"vel\":0.00,\"feed\":0.00,\"unit\":1,\"coor\":1,\"momo\":4,\"plan\":0,\"path\":2,\"dist\":0,\"admo\":1,\"frmo\":1,\"tool\":0,\"posx\":-360.000,\"posy\":-230.000,\"posz\":0.000,\"posa\":0.000,\"posb\":0.000,\"posc\":0.000,\"mpox\":0.000,\"mpoy\":0.000,\"mpoz\":0.000,\"mpoa\":0.000,\"mpob\":0.000,\"mpoc\":0.000,\"spc\":0,\"sps\":0.000,\"com\":0,\"cof\":0}},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 8352,
+      "phase": "poll",
+      "line": "{\"r\":{\"qr\":32},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 8368,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpox\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 8384,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoy\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 8400,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoz\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 8416,
+      "phase": "poll",
+      "line": "{\"r\":{\"spe\":0},\"f\":[2,0,13]}"
+    },
+    {
+      "ms": 8548,
+      "phase": "poll",
+      "line": "{\"r\":{\"sr\":{\"stat\":1,\"line\":0,\"vel\":0.00,\"feed\":0.00,\"unit\":1,\"coor\":1,\"momo\":4,\"plan\":0,\"path\":2,\"dist\":0,\"admo\":1,\"frmo\":1,\"tool\":0,\"posx\":-360.000,\"posy\":-230.000,\"posz\":0.000,\"posa\":0.000,\"posb\":0.000,\"posc\":0.000,\"mpox\":0.000,\"mpoy\":0.000,\"mpoz\":0.000,\"mpoa\":0.000,\"mpob\":0.000,\"mpoc\":0.000,\"spc\":0,\"sps\":0.000,\"com\":0,\"cof\":0}},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 8564,
+      "phase": "poll",
+      "line": "{\"r\":{\"qr\":32},\"f\":[2,0,12]}"
+    },
+    {
+      "ms": 8580,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpox\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 8596,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoy\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 8612,
+      "phase": "poll",
+      "line": "{\"r\":{\"mpoz\":0.000},\"f\":[2,0,14]}"
+    },
+    {
+      "ms": 8628,
+      "phase": "poll",
+      "line": "{\"r\":{\"spe\":0},\"f\":[2,0,13]}"
+    }
+  ],
+  "queries": [
+    {
+      "pass": 1,
+      "key": "sr",
+      "at": 6575,
+      "response": {
+        "ms": 6627,
+        "status": 0,
+        "value": {
+          "stat": 1,
+          "line": 0,
+          "vel": 0,
+          "feed": 0,
+          "unit": 1,
+          "coor": 1,
+          "momo": 4,
+          "plan": 0,
+          "path": 2,
+          "dist": 0,
+          "admo": 1,
+          "frmo": 1,
+          "tool": 0,
+          "posx": -360,
+          "posy": -230,
+          "posz": 0,
+          "posa": 0,
+          "posb": 0,
+          "posc": 0,
+          "mpox": 0,
+          "mpoy": 0,
+          "mpoz": 0,
+          "mpoa": 0,
+          "mpob": 0,
+          "mpoc": 0,
+          "spc": 0,
+          "sps": 0,
+          "com": 0,
+          "cof": 0
+        }
+      }
+    },
+    {
+      "pass": 1,
+      "key": "qr",
+      "at": 6636,
+      "response": {
+        "ms": 6643,
+        "status": 0,
+        "value": 32
+      }
+    },
+    {
+      "pass": 1,
+      "key": "mpox",
+      "at": 6646,
+      "response": {
+        "ms": 6659,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 1,
+      "key": "mpoy",
+      "at": 6667,
+      "response": {
+        "ms": 6676,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 1,
+      "key": "mpoz",
+      "at": 6677,
+      "response": {
+        "ms": 6692,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 1,
+      "key": "spe",
+      "at": 6697,
+      "response": {
+        "ms": 6708,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 2,
+      "key": "sr",
+      "at": 6797,
+      "response": {
+        "ms": 6847,
+        "status": 0,
+        "value": {
+          "stat": 1,
+          "line": 0,
+          "vel": 0,
+          "feed": 0,
+          "unit": 1,
+          "coor": 1,
+          "momo": 4,
+          "plan": 0,
+          "path": 2,
+          "dist": 0,
+          "admo": 1,
+          "frmo": 1,
+          "tool": 0,
+          "posx": -360,
+          "posy": -230,
+          "posz": 0,
+          "posa": 0,
+          "posb": 0,
+          "posc": 0,
+          "mpox": 0,
+          "mpoy": 0,
+          "mpoz": 0,
+          "mpoa": 0,
+          "mpob": 0,
+          "mpoc": 0,
+          "spc": 0,
+          "sps": 0,
+          "com": 0,
+          "cof": 0
+        }
+      }
+    },
+    {
+      "pass": 2,
+      "key": "qr",
+      "at": 6848,
+      "response": {
+        "ms": 6863,
+        "status": 0,
+        "value": 32
+      }
+    },
+    {
+      "pass": 2,
+      "key": "mpox",
+      "at": 6868,
+      "response": {
+        "ms": 6879,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 2,
+      "key": "mpoy",
+      "at": 6879,
+      "response": {
+        "ms": 6895,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 2,
+      "key": "mpoz",
+      "at": 6900,
+      "response": {
+        "ms": 6911,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 2,
+      "key": "spe",
+      "at": 6920,
+      "response": {
+        "ms": 6927,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 3,
+      "key": "sr",
+      "at": 7010,
+      "response": {
+        "ms": 7058,
+        "status": 0,
+        "value": {
+          "stat": 1,
+          "line": 0,
+          "vel": 0,
+          "feed": 0,
+          "unit": 1,
+          "coor": 1,
+          "momo": 4,
+          "plan": 0,
+          "path": 2,
+          "dist": 0,
+          "admo": 1,
+          "frmo": 1,
+          "tool": 0,
+          "posx": -360,
+          "posy": -230,
+          "posz": 0,
+          "posa": 0,
+          "posb": 0,
+          "posc": 0,
+          "mpox": 0,
+          "mpoy": 0,
+          "mpoz": 0,
+          "mpoa": 0,
+          "mpob": 0,
+          "mpoc": 0,
+          "spc": 0,
+          "sps": 0,
+          "com": 0,
+          "cof": 0
+        }
+      }
+    },
+    {
+      "pass": 3,
+      "key": "qr",
+      "at": 7060,
+      "response": {
+        "ms": 7074,
+        "status": 0,
+        "value": 32
+      }
+    },
+    {
+      "pass": 3,
+      "key": "mpox",
+      "at": 7082,
+      "response": {
+        "ms": 7090,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 3,
+      "key": "mpoy",
+      "at": 7093,
+      "response": {
+        "ms": 7106,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 3,
+      "key": "mpoz",
+      "at": 7114,
+      "response": {
+        "ms": 7122,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 3,
+      "key": "spe",
+      "at": 7125,
+      "response": {
+        "ms": 7138,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 4,
+      "key": "sr",
+      "at": 7226,
+      "response": {
+        "ms": 7277,
+        "status": 0,
+        "value": {
+          "stat": 1,
+          "line": 0,
+          "vel": 0,
+          "feed": 0,
+          "unit": 1,
+          "coor": 1,
+          "momo": 4,
+          "plan": 0,
+          "path": 2,
+          "dist": 0,
+          "admo": 1,
+          "frmo": 1,
+          "tool": 0,
+          "posx": -360,
+          "posy": -230,
+          "posz": 0,
+          "posa": 0,
+          "posb": 0,
+          "posc": 0,
+          "mpox": 0,
+          "mpoy": 0,
+          "mpoz": 0,
+          "mpoa": 0,
+          "mpob": 0,
+          "mpoc": 0,
+          "spc": 0,
+          "sps": 0,
+          "com": 0,
+          "cof": 0
+        }
+      }
+    },
+    {
+      "pass": 4,
+      "key": "qr",
+      "at": 7277,
+      "response": {
+        "ms": 7293,
+        "status": 0,
+        "value": 32
+      }
+    },
+    {
+      "pass": 4,
+      "key": "mpox",
+      "at": 7297,
+      "response": {
+        "ms": 7309,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 4,
+      "key": "mpoy",
+      "at": 7317,
+      "response": {
+        "ms": 7325,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 4,
+      "key": "mpoz",
+      "at": 7327,
+      "response": {
+        "ms": 7342,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 4,
+      "key": "spe",
+      "at": 7348,
+      "response": {
+        "ms": 7357,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 5,
+      "key": "sr",
+      "at": 7438,
+      "response": {
+        "ms": 7487,
+        "status": 0,
+        "value": {
+          "stat": 1,
+          "line": 0,
+          "vel": 0,
+          "feed": 0,
+          "unit": 1,
+          "coor": 1,
+          "momo": 4,
+          "plan": 0,
+          "path": 2,
+          "dist": 0,
+          "admo": 1,
+          "frmo": 1,
+          "tool": 0,
+          "posx": -360,
+          "posy": -230,
+          "posz": 0,
+          "posa": 0,
+          "posb": 0,
+          "posc": 0,
+          "mpox": 0,
+          "mpoy": 0,
+          "mpoz": 0,
+          "mpoa": 0,
+          "mpob": 0,
+          "mpoc": 0,
+          "spc": 0,
+          "sps": 0,
+          "com": 0,
+          "cof": 0
+        }
+      }
+    },
+    {
+      "pass": 5,
+      "key": "qr",
+      "at": 7488,
+      "response": {
+        "ms": 7502,
+        "status": 0,
+        "value": 32
+      }
+    },
+    {
+      "pass": 5,
+      "key": "mpox",
+      "at": 7508,
+      "response": {
+        "ms": 7518,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 5,
+      "key": "mpoy",
+      "at": 7518,
+      "response": {
+        "ms": 7534,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 5,
+      "key": "mpoz",
+      "at": 7538,
+      "response": {
+        "ms": 7550,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 5,
+      "key": "spe",
+      "at": 7558,
+      "response": {
+        "ms": 7566,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 6,
+      "key": "sr",
+      "at": 7648,
+      "response": {
+        "ms": 7697,
+        "status": 0,
+        "value": {
+          "stat": 1,
+          "line": 0,
+          "vel": 0,
+          "feed": 0,
+          "unit": 1,
+          "coor": 1,
+          "momo": 4,
+          "plan": 0,
+          "path": 2,
+          "dist": 0,
+          "admo": 1,
+          "frmo": 1,
+          "tool": 0,
+          "posx": -360,
+          "posy": -230,
+          "posz": 0,
+          "posa": 0,
+          "posb": 0,
+          "posc": 0,
+          "mpox": 0,
+          "mpoy": 0,
+          "mpoz": 0,
+          "mpoa": 0,
+          "mpob": 0,
+          "mpoc": 0,
+          "spc": 0,
+          "sps": 0,
+          "com": 0,
+          "cof": 0
+        }
+      }
+    },
+    {
+      "pass": 6,
+      "key": "qr",
+      "at": 7700,
+      "response": {
+        "ms": 7712,
+        "status": 0,
+        "value": 32
+      }
+    },
+    {
+      "pass": 6,
+      "key": "mpox",
+      "at": 7721,
+      "response": {
+        "ms": 7729,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 6,
+      "key": "mpoy",
+      "at": 7732,
+      "response": {
+        "ms": 7744,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 6,
+      "key": "mpoz",
+      "at": 7752,
+      "response": {
+        "ms": 7761,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 6,
+      "key": "spe",
+      "at": 7763,
+      "response": {
+        "ms": 7776,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 7,
+      "key": "sr",
+      "at": 7865,
+      "response": {
+        "ms": 7915,
+        "status": 0,
+        "value": {
+          "stat": 1,
+          "line": 0,
+          "vel": 0,
+          "feed": 0,
+          "unit": 1,
+          "coor": 1,
+          "momo": 4,
+          "plan": 0,
+          "path": 2,
+          "dist": 0,
+          "admo": 1,
+          "frmo": 1,
+          "tool": 0,
+          "posx": -360,
+          "posy": -230,
+          "posz": 0,
+          "posa": 0,
+          "posb": 0,
+          "posc": 0,
+          "mpox": 0,
+          "mpoy": 0,
+          "mpoz": 0,
+          "mpoa": 0,
+          "mpob": 0,
+          "mpoc": 0,
+          "spc": 0,
+          "sps": 0,
+          "com": 0,
+          "cof": 0
+        }
+      }
+    },
+    {
+      "pass": 7,
+      "key": "qr",
+      "at": 7916,
+      "response": {
+        "ms": 7932,
+        "status": 0,
+        "value": 32
+      }
+    },
+    {
+      "pass": 7,
+      "key": "mpox",
+      "at": 7936,
+      "response": {
+        "ms": 7947,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 7,
+      "key": "mpoy",
+      "at": 7956,
+      "response": {
+        "ms": 7963,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 7,
+      "key": "mpoz",
+      "at": 7965,
+      "response": {
+        "ms": 7979,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 7,
+      "key": "spe",
+      "at": 7985,
+      "response": {
+        "ms": 7996,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 8,
+      "key": "sr",
+      "at": 8076,
+      "response": {
+        "ms": 8124,
+        "status": 0,
+        "value": {
+          "stat": 1,
+          "line": 0,
+          "vel": 0,
+          "feed": 0,
+          "unit": 1,
+          "coor": 1,
+          "momo": 4,
+          "plan": 0,
+          "path": 2,
+          "dist": 0,
+          "admo": 1,
+          "frmo": 1,
+          "tool": 0,
+          "posx": -360,
+          "posy": -230,
+          "posz": 0,
+          "posa": 0,
+          "posb": 0,
+          "posc": 0,
+          "mpox": 0,
+          "mpoy": 0,
+          "mpoz": 0,
+          "mpoa": 0,
+          "mpob": 0,
+          "mpoc": 0,
+          "spc": 0,
+          "sps": 0,
+          "com": 0,
+          "cof": 0
+        }
+      }
+    },
+    {
+      "pass": 8,
+      "key": "qr",
+      "at": 8126,
+      "response": {
+        "ms": 8140,
+        "status": 0,
+        "value": 32
+      }
+    },
+    {
+      "pass": 8,
+      "key": "mpox",
+      "at": 8147,
+      "response": {
+        "ms": 8156,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 8,
+      "key": "mpoy",
+      "at": 8157,
+      "response": {
+        "ms": 8172,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 8,
+      "key": "mpoz",
+      "at": 8178,
+      "response": {
+        "ms": 8188,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 8,
+      "key": "spe",
+      "at": 8198,
+      "response": {
+        "ms": 8204,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 9,
+      "key": "sr",
+      "at": 8288,
+      "response": {
+        "ms": 8336,
+        "status": 0,
+        "value": {
+          "stat": 1,
+          "line": 0,
+          "vel": 0,
+          "feed": 0,
+          "unit": 1,
+          "coor": 1,
+          "momo": 4,
+          "plan": 0,
+          "path": 2,
+          "dist": 0,
+          "admo": 1,
+          "frmo": 1,
+          "tool": 0,
+          "posx": -360,
+          "posy": -230,
+          "posz": 0,
+          "posa": 0,
+          "posb": 0,
+          "posc": 0,
+          "mpox": 0,
+          "mpoy": 0,
+          "mpoz": 0,
+          "mpoa": 0,
+          "mpob": 0,
+          "mpoc": 0,
+          "spc": 0,
+          "sps": 0,
+          "com": 0,
+          "cof": 0
+        }
+      }
+    },
+    {
+      "pass": 9,
+      "key": "qr",
+      "at": 8338,
+      "response": {
+        "ms": 8352,
+        "status": 0,
+        "value": 32
+      }
+    },
+    {
+      "pass": 9,
+      "key": "mpox",
+      "at": 8358,
+      "response": {
+        "ms": 8368,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 9,
+      "key": "mpoy",
+      "at": 8369,
+      "response": {
+        "ms": 8384,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 9,
+      "key": "mpoz",
+      "at": 8389,
+      "response": {
+        "ms": 8400,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 9,
+      "key": "spe",
+      "at": 8409,
+      "response": {
+        "ms": 8416,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 10,
+      "key": "sr",
+      "at": 8500,
+      "response": {
+        "ms": 8548,
+        "status": 0,
+        "value": {
+          "stat": 1,
+          "line": 0,
+          "vel": 0,
+          "feed": 0,
+          "unit": 1,
+          "coor": 1,
+          "momo": 4,
+          "plan": 0,
+          "path": 2,
+          "dist": 0,
+          "admo": 1,
+          "frmo": 1,
+          "tool": 0,
+          "posx": -360,
+          "posy": -230,
+          "posz": 0,
+          "posa": 0,
+          "posb": 0,
+          "posc": 0,
+          "mpox": 0,
+          "mpoy": 0,
+          "mpoz": 0,
+          "mpoa": 0,
+          "mpob": 0,
+          "mpoc": 0,
+          "spc": 0,
+          "sps": 0,
+          "com": 0,
+          "cof": 0
+        }
+      }
+    },
+    {
+      "pass": 10,
+      "key": "qr",
+      "at": 8551,
+      "response": {
+        "ms": 8564,
+        "status": 0,
+        "value": 32
+      }
+    },
+    {
+      "pass": 10,
+      "key": "mpox",
+      "at": 8570,
+      "response": {
+        "ms": 8580,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 10,
+      "key": "mpoy",
+      "at": 8580,
+      "response": {
+        "ms": 8596,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 10,
+      "key": "mpoz",
+      "at": 8601,
+      "response": {
+        "ms": 8612,
+        "status": 0,
+        "value": 0
+      }
+    },
+    {
+      "pass": 10,
+      "key": "spe",
+      "at": 8620,
+      "response": {
+        "ms": 8628,
+        "status": 0,
+        "value": 0
+      }
+    }
+  ],
+  "settings": {
+    "fb": 450.06,
+    "fbs": "",
+    "fbc": "",
+    "fv": 0.97,
+    "hp": 1,
+    "hv": 8,
+    "id": "5X0850-TMH",
+    "mfo": 1,
+    "mto": 1,
+    "sso": 1,
+    "ja": 2000000,
+    "ct": 0.01,
+    "sl": 0,
+    "st": 1,
+    "mt": 10,
+    "ej": 1,
+    "jv": 4,
+    "js": 1,
+    "tv": 1,
+    "qv": 1,
+    "sv": 1,
+    "si": 200,
+    "ec": 0,
+    "ee": 0,
+    "ex": 1,
+    "rxm": 0,
+    "baud": 5,
+    "gpl": 0,
+    "gun": 1,
+    "gco": 1,
+    "gpa": 2,
+    "gdi": 0,
+    "spep": 1,
+    "spdp": 0,
+    "prbp": 0,
+    "os": 0
+  },
+  "state": {
+    "mt": 10,
+    "pwr": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    },
+    "qr": 32,
+    "sr": {
+      "machineState": 1,
+      "velocity": 0,
+      "line": 0,
+      "feedrate": 0,
+      "mpos": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "wpos": {
+        "x": -360,
+        "y": -230,
+        "z": 0,
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "modal": {
+        "motion": "G80",
+        "wcs": "G54",
+        "plane": "G17",
+        "units": "G21",
+        "distance": "G90",
+        "feedrate": "G94",
+        "path": "G64",
+        "spindle": "M5",
+        "coolant": "M9",
+        "arcdistance": "G91"
+      },
+      "tool": 0,
+      "tlo": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "spe": 0,
+      "spd": 0,
+      "spc": 0,
+      "sps": 0
+    }
+  },
+  "startupState": {
+    "mt": 10,
+    "pwr": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    },
+    "qr": 32,
+    "sr": {
+      "machineState": 1,
+      "velocity": 0,
+      "line": 0,
+      "feedrate": 0,
+      "mpos": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "wpos": {
+        "x": -360,
+        "y": -230,
+        "z": 0,
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "modal": {
+        "motion": "G80",
+        "wcs": "G54",
+        "plane": "G17",
+        "units": "G21",
+        "distance": "G90",
+        "feedrate": "G94",
+        "path": "G64",
+        "spindle": "M5",
+        "coolant": "M9",
+        "arcdistance": "G91"
+      },
+      "tool": 0,
+      "tlo": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "spe": 0,
+      "spd": 0,
+      "spc": 0,
+      "sps": 0
+    }
+  },
+  "startupSettings": {
+    "fb": 450.06,
+    "fbs": "",
+    "fbc": "",
+    "fv": 0.97,
+    "hp": 1,
+    "hv": 8,
+    "id": "5X0850-TMH",
+    "mfo": 1,
+    "mto": 1,
+    "sso": 1,
+    "ja": 2000000,
+    "ct": 0.01,
+    "sl": 0,
+    "st": 1,
+    "mt": 10,
+    "ej": 1,
+    "jv": 4,
+    "js": 1,
+    "tv": 1,
+    "qv": 1,
+    "sv": 1,
+    "si": 200,
+    "ec": 0,
+    "ee": 0,
+    "ex": 1,
+    "rxm": 0,
+    "baud": 5,
+    "gpl": 0,
+    "gun": 1,
+    "gco": 1,
+    "gpa": 2,
+    "gdi": 0,
+    "spep": 1,
+    "spdp": 0,
+    "prbp": 0,
+    "os": 0
+  },
+  "startupWindowMs": 6410,
+  "hostTty": {
+    "xon": false,
+    "xoff": false,
+    "rtscts": false,
+    "baud115200": true
+  },
+  "end": "serial port closed",
+  "durationMs": 9014
+}

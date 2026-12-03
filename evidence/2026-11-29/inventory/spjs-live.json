@@ -1,0 +1,61 @@
+{
+  "captured_utc": "2026-11-30T00:01:48.885Z",
+  "endpoint": "ws://192.168.1.185:8989/ws",
+  "version": "1.96",
+  "ports": [
+    {
+      "Name": "/dev/ttyAMA10",
+      "Friendly": "ttyAMA10",
+      "SerialNumber": "",
+      "DeviceClass": "",
+      "IsOpen": false,
+      "IsPrimary": false,
+      "RelatedNames": null,
+      "Baud": 0,
+      "BufferAlgorithm": "",
+      "AvailableBufferAlgorithms": [
+        "default",
+        "timed",
+        "nodemcu",
+        "tinyg",
+        "tinyg_old",
+        "tinyg_linemode",
+        "tinyg_tidmode",
+        "tinygg2",
+        "grbl",
+        "marlin"
+      ],
+      "Ver": 1.96,
+      "UsbVid": "",
+      "UsbPid": "",
+      "FeedRateOverride": 0
+    },
+    {
+      "Name": "/dev/ttyUSB0",
+      "Friendly": "FTDI FT230X Basic UART (ttyUSB0)",
+      "SerialNumber": "DN00W958",
+      "DeviceClass": "00",
+      "IsOpen": false,
+      "IsPrimary": false,
+      "RelatedNames": null,
+      "Baud": 0,
+      "BufferAlgorithm": "",
+      "AvailableBufferAlgorithms": [
+        "default",
+        "timed",
+        "nodemcu",
+        "tinyg",
+        "tinyg_old",
+        "tinyg_linemode",
+        "tinyg_tidmode",
+        "tinygg2",
+        "grbl",
+        "marlin"
+      ],
+      "Ver": 1.96,
+      "UsbVid": "0403",
+      "UsbPid": "6015",
+      "FeedRateOverride": 0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "allowRemoteAccess": false,
+  "ports": [
+    {
+      "path": "/dev/serial/by-id/usb-FTDI_FT230X_Basic_UART_DN00W958-if00-port0",
+      "manufacturer": "SMW3D OX · TinyG v8"
+    }
+  ]
+}

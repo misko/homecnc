@@ -1,0 +1,261 @@
+{
+  "profile": "stock",
+  "old_build": 440.2,
+  "tested_build": 450.06,
+  "board_id": "5X0850-TMH",
+  "startup_commands": [
+    "ej",
+    "jv",
+    "qv",
+    "sv",
+    "si",
+    "spe",
+    "spd",
+    "spc",
+    "sps",
+    "com",
+    "cof",
+    "sr",
+    "sys",
+    "mt",
+    "pwr",
+    "qr",
+    "sr"
+  ],
+  "startup_replies": [
+    [
+      "ej",
+      0
+    ],
+    [
+      "jv",
+      0
+    ],
+    [
+      "qv",
+      0
+    ],
+    [
+      "sv",
+      0
+    ],
+    [
+      "si",
+      0
+    ],
+    [
+      "spe",
+      0
+    ],
+    [
+      "spd",
+      0
+    ],
+    [
+      "spc",
+      0
+    ],
+    [
+      "sps",
+      0
+    ],
+    [
+      "com",
+      0
+    ],
+    [
+      "cof",
+      0
+    ],
+    [
+      "sr",
+      0
+    ],
+    [
+      "sys",
+      0
+    ],
+    [
+      "mt",
+      0
+    ],
+    [
+      "pwr",
+      0
+    ],
+    [
+      "qr",
+      0
+    ],
+    [
+      "sr",
+      0
+    ]
+  ],
+  "received_all_startup_replies_in_order": true,
+  "optional_queries": {
+    "spe": {
+      "status": 0,
+      "value": 0
+    },
+    "spd": {
+      "status": 0,
+      "value": 0
+    },
+    "spc": {
+      "status": 0,
+      "value": 0
+    },
+    "sps": {
+      "status": 0,
+      "value": 0.0
+    },
+    "com": {
+      "status": 0,
+      "value": 0
+    },
+    "cof": {
+      "status": 0,
+      "value": 0
+    }
+  },
+  "host_tty": {
+    "xon": false,
+    "xoff": false,
+    "rtscts": false,
+    "baud115200": true
+  },
+  "tinyg_flow_mode": 1,
+  "startup_window_ms": 6410,
+  "end": "serial port closed",
+  "selector_chars": 246,
+  "requested_sr_fields": [
+    "stat",
+    "line",
+    "vel",
+    "feed",
+    "unit",
+    "coor",
+    "momo",
+    "plan",
+    "path",
+    "dist",
+    "admo",
+    "frmo",
+    "tool",
+    "posx",
+    "posy",
+    "posz",
+    "posa",
+    "posb",
+    "posc",
+    "mpox",
+    "mpoy",
+    "mpoz",
+    "mpoa",
+    "mpob",
+    "mpoc",
+    "spc",
+    "sps",
+    "com",
+    "cof",
+    "tofx",
+    "tofy",
+    "tofz",
+    "tofa",
+    "tofb",
+    "tofc"
+  ],
+  "selector_status": 0,
+  "final_sr": {
+    "stat": 1,
+    "line": 0,
+    "vel": 0.0,
+    "feed": 0.0,
+    "unit": 1,
+    "coor": 1,
+    "momo": 4,
+    "plan": 0,
+    "path": 2,
+    "dist": 0,
+    "admo": 1,
+    "frmo": 1,
+    "tool": 0,
+    "posx": -360.0,
+    "posy": -230.0,
+    "posz": 0.0,
+    "posa": 0.0,
+    "posb": 0.0,
+    "posc": 0.0,
+    "mpox": 0.0,
+    "mpoy": 0.0,
+    "mpoz": 0.0,
+    "mpoa": 0.0,
+    "mpob": 0.0,
+    "mpoc": 0.0,
+    "spc": 0,
+    "sps": 0.0,
+    "com": 0,
+    "cof": 0
+  },
+  "requested_but_omitted": [
+    "tofx",
+    "tofy",
+    "tofz",
+    "tofa",
+    "tofb",
+    "tofc"
+  ],
+  "xyz_match_independent_readback": true,
+  "cncjs_state": {
+    "machineState": 1,
+    "velocity": 0,
+    "line": 0,
+    "feedrate": 0,
+    "mpos": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "a": 0,
+      "b": 0,
+      "c": 0
+    },
+    "wpos": {
+      "x": -360,
+      "y": -230,
+      "z": 0,
+      "a": 0,
+      "b": 0,
+      "c": 0
+    },
+    "modal": {
+      "motion": "G80",
+      "wcs": "G54",
+      "plane": "G17",
+      "units": "G21",
+      "distance": "G90",
+      "feedrate": "G94",
+      "path": "G64",
+      "spindle": "M5",
+      "coolant": "M9",
+      "arcdistance": "G91"
+    },
+    "tool": 0,
+    "tlo": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "spe": 0,
+    "spd": 0,
+    "spc": 0,
+    "sps": 0
+  },
+  "poll_count": 60,
+  "poll_ok": 60,
+  "poll_mismatches": [],
+  "poll_latency_ms": {
+    "median": 13,
+    "max": 52
+  }
+}

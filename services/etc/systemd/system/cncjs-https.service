@@ -1,0 +1,19 @@
+[Unit]
+Description=Shop LAN HTTPS access to CNCjs
+After=network.target cncjs.service
+Requires=cncjs.service
+
+[Service]
+User=stunnel4
+Group=stunnel4
+LoadCredential=server.key:/etc/cncjs/server.key
+ExecStart=/usr/bin/stunnel4 /etc/cncjs/https.conf
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

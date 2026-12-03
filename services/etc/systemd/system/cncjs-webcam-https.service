@@ -1,0 +1,19 @@
+[Unit]
+Description=Shop LAN HTTPS access to the CNCjs webcam
+Wants=cncjs-webcam.service cncjs-webcam-proxy.service
+After=network.target cncjs-webcam.service cncjs-webcam-proxy.service
+
+[Service]
+User=stunnel4
+Group=stunnel4
+LoadCredential=server.key:/etc/cncjs/server.key
+ExecStart=/usr/bin/stunnel4 /etc/cncjs/webcam-https.conf
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

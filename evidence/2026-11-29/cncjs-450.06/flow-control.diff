@@ -1,0 +1,11 @@
+--- a/dist/cncjs/server/controllers/TinyG/TinyGController.js
++++ b/dist/cncjs/server/controllers/TinyG/TinyGController.js
+@@ -219,6 +219,8 @@
+       path: _port,
+       baudRate: baudrate,
+       rtscts: rtscts,
++      xon: _port === '/dev/serial/by-id/usb-FTDI_FT230X_Basic_UART_DN00W958-if00-port0',
++      xoff: _port === '/dev/serial/by-id/usb-FTDI_FT230X_Basic_UART_DN00W958-if00-port0',
+       writeFilter: function writeFilter(data) {
+         return data;
+       }

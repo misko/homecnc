@@ -1,0 +1,10 @@
+{
+  "bjd": {
+    "440.20_eeprom_byte_offset": 652,
+    "440.20_stored_float": 0.009999999776482582
+  },
+  "cjd": {
+    "440.20_eeprom_byte_offset": 684,
+    "440.20_stored_float": 0.009999999776482582
+  }
+}

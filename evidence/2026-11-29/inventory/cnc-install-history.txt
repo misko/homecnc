@@ -1,0 +1,18 @@
+   843	minicom -D /dev/ttyACM0 
+   844	ps aux | grep 
+   845	ps aux | grep mini
+   846	kill 2083 2403
+   847	ps aux
+   848	minicom -D /dev/ttyUSB0 
+   849	minicom -D /dev/ttyACM0 
+   850	minicom -D /dev/ttyUSB0 
+   851	wget https://github.com/chilipeppr/serial-port-json-server/releases/download/v1.96/serial-port-json-server-1.96_linux_arm.tar.gz
+   852	tar -zxvf serial-port-json-server-1.96_linux_arm.tar.gz 
+   853	cd serial-port-json-server-1.96_linux_arm/
+   854	ls
+   855	chmod 777 serial-port-json-server 
+   856	sudo ./serial-port-json-server -createstartupscript
+   857	sudo /etc/init.d/serial-port-json-server start
+   858	sudo /etc/init.d/serial-port-json-server status
+   859	ifconfig
+   860	sudo halt

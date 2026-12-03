@@ -1,0 +1,25 @@
+[Unit]
+Description=CNCjs for the SMW3D OX TinyG
+After=network.target
+
+[Service]
+User=cncjs
+Group=cncjs
+SupplementaryGroups=dialout
+StateDirectory=cncjs
+StateDirectoryMode=0700
+WorkingDirectory=/var/lib/cncjs
+Environment=HOME=/var/lib/cncjs
+Environment=NODE_ENV=production
+Environment=PATH=/opt/cncjs/bin:/usr/bin:/bin
+ExecStart=/opt/cncjs/bin/node /opt/cncjs/app/node_modules/cncjs/bin/cncjs --config /var/lib/cncjs/.cncrc --host 127.0.0.1 --port 8001 --controller TinyG
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

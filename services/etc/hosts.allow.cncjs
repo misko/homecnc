@@ -1,0 +1,2 @@
+cncjs-shop: 192.168.0.0/255.255.252.0 127.0.0.1 : ALLOW
+cncjs-shop: ALL : DENY

@@ -1,0 +1,45 @@
+# SMW3D OX CNC
+
+This repository documents the shop’s SMW3D OX as configured on December 3, 2026 (UTC). A Raspberry Pi 5 runs CNCjs and sends G-code over USB to a TinyG v8. TinyG controls the spindle output and four stepper motors on three axes. CAD/CAM runs on the operator’s workstation. [Current controller readback](configs/tinyg/current.json) · [Pi services and scripts](services/README.md) · [Hardware and tooling](docs/shop-hardware.md)
+
+## Connect from the shop
+
+Open [CNCjs on the shop network](https://192.168.1.185:8000/) and sign in with the shop account. Compare the local HTTPS certificate against the [archived public certificate](references/grblpi5-cncjs.crt) when first connecting. In the CNCjs Connection widget, choose **TinyG** and **115200 baud**, turn hardware flow control off, then open the FTDI port ending in `DN00W958-if00-port0`. The deployed serial driver enables XON/XOFF for this adapter.
+
+| Component | Installed setup |
+|---|---|
+| Host | `grblpi5`, Raspberry Pi 5 Model B, 4 GiB, 64-bit Debian 12 Bookworm. Ethernet connects it to the shop LAN. |
+| Sender | CNCjs 1.14.0 with Node.js 24.22.3. A systemd service starts it on loopback port 8001 at boot. Stunnel exposes the shop HTTPS interface on port 8000. |
+| Webcam | Innomaker USB camera with µStreamer, a token-checking proxy and HTTPS on port 8002. The camera services also start at boot. |
+| Motion controller | Synthetos TinyG v8, firmware 0.97 build **450.06**. An FTDI FT230X connects over USB. The former ChiliPeppr SPJS 1.96 service is installed and disabled. |
+| Mechanics | Belt-driven X and dual Y, leadscrew Z, HXXJ GS52 spindle as identified by the operator. This machine has no physical homing switches. |
+
+## Axes, holding torque and work zero
+
+From the operator’s side, the intended spindle motion is **X+ right, Y+ away, Z+ up**. The operator observed X+ moving left before the December 3 change. Motor 3 polarity was reversed and read back on the controller. Physical X travel still needs an operator jog check. With the spindle off and clearance in both directions, select a 1 mm increment and check X+ once. Verify both XY directions and re-establish the work origin at the physical datum used in CAM before cutting.
+
+| TinyG output | Axis | Travel per motor revolution | Microsteps | Polarity (`po`) |
+|---|---|---:|---:|---:|
+| 1 | Y | 40 mm | 8 | 0 |
+| 2 | Y | 40 mm | 8 | 1 |
+| 3 | X | 60 mm | 8 | 0 |
+| 4 | Z | 8 mm | 4 | 1 |
+
+All four motors have power mode 2 (energized during a machining cycle), with a shared `mt=900` second idle timeout. Support the Z assembly if removing power could let it drop. G54 read zero on all axes at capture. The configured X/Y/Z ranges are 0–150, 0–150 and 0–75 mm, with soft limits disabled. Use shop measurements to establish the usable envelope. See [controller capture notes](configs/tinyg/README.md).
+
+## Shop records
+
+| Record | What it contains |
+|---|---|
+| [OX small-format assembly manual](manuals/README.md) | Illustrated 37-page PDF, editable OpenDocument version and checksums. |
+| [Hardware and tooling notes](docs/shop-hardware.md) | Belt lengths and pitch checks, spindle and collet identification, tool reach for hardwood, Festool CT 15 connection and measured vs. outstanding fit checks. |
+| [Limit-switch notes (PDF)](references/SMW3D-OX-Limit-Switch-Notes.pdf) · [Editable notes](references/SMW3D-OX-Limit-Switch-Notes.odt) | Switch references for a potential retrofit. |
+| [Earlier shopping list](references/OX-Amazon-Shopping-List.pdf) | Dated selection of shop supplies. Check sizes against the installed machine and recheck availability before ordering. |
+| [Pi services](services/README.md) | Installed systemd units, HTTPS configuration, webcam proxy, CNCjs dependency lock and the deployed adapter-specific flow-control patch. |
+| [Controller tools](tools/README.md) | Capture and verify settings through CNCjs. The [offline qualification test](tools/qualification/README.md) replays the reporting checks. |
+| [Firmware update record](evidence/2026-11-29/tinyg-450.06/REPORT.md) · [440.20 recovery bundle](backups/grblpi5-tinyg-440.20-recovery.zip) | Upgrade verification, application and EEPROM backups, and the original controller settings. Recovery data predates the motor and work-offset changes. |
+| [CNCjs tests on 450.06](evidence/2026-11-29/cncjs-450.06/REPORT.md) · [440.20 comparison](evidence/2026-11-29/cncjs-test/REPORT.md) | Sender handshakes, flow-control comparison and sixty read-only checks per 450.06 trial. |
+| [Historic board configuration](references/2018-12-10_19t21t46_tinyG_449.01.conf) · [Original setup references](references/RESOURCES.md) | December 2018 settings for this board, manufacturer guides and the ChiliPeppr/JSCut workflow. |
+| [Platform inventory](evidence/2026-11-29/inventory/platform.txt) · [CNC installation commands](evidence/2026-11-29/inventory/cnc-install-history.txt) · [Stack review](STACK-REVIEW.md) | Original Pi software, how the serial bridge was installed and the comparison preceding the CNCjs deployment. |
+
+The owner retains the raw Pi archives and complete shell history privately on gauss. A replacement Pi needs its own service credentials and private keys. The [service notes](services/README.md) identify the required inputs.

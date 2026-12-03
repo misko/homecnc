@@ -1,0 +1,18 @@
+2024-05-06T04:31:00+0100 grblpi5 kernel: usb 3-1: Product: LUNYEE_4axis_Control
+2024-05-06T04:31:01+0100 grblpi5 kernel: cdc_acm 3-1:1.0: ttyACM0: USB ACM device
+2024-05-06T04:48:21+0100 grblpi5 kernel: usb 3-1: Product: LUNYEE_4axis_Control
+2024-05-06T04:48:21+0100 grblpi5 kernel: cdc_acm 3-1:1.0: ttyACM0: USB ACM device
+2024-05-06T04:54:23+0100 grblpi5 kernel: usb 3-1: Product: FT230X Basic UART
+2024-05-06T04:54:23+0100 grblpi5 kernel: usb 3-1: FTDI USB Serial Device converter now attached to ttyUSB0
+2024-05-06T05:23:34+0100 grblpi5 kernel: ftdi_sio ttyUSB0: error from flowcontrol urb
+2024-05-06T05:23:34+0100 grblpi5 kernel: ftdi_sio ttyUSB0: FTDI USB Serial Device converter now disconnected from ttyUSB0
+2024-05-06T05:17:01+0100 grblpi5 kernel: usb 3-1: Product: FT230X Basic UART
+2024-05-06T05:17:02+0100 grblpi5 kernel: usb 3-1: FTDI USB Serial Device converter now attached to ttyUSB0
+2024-05-06T05:17:01+0100 grblpi5 kernel: usb 3-1: Product: FT230X Basic UART
+2024-05-06T05:17:02+0100 grblpi5 kernel: usb 3-1: FTDI USB Serial Device converter now attached to ttyUSB0
+2024-05-06T05:17:01+0100 grblpi5 kernel: usb 3-1: Product: FT230X Basic UART
+2024-05-06T05:17:02+0100 grblpi5 kernel: usb 3-1: FTDI USB Serial Device converter now attached to ttyUSB0
+2024-05-06T05:17:01+0100 grblpi5 kernel: usb 3-1: Product: FT230X Basic UART
+2024-05-06T05:17:04+0100 grblpi5 kernel: usb 3-1: FTDI USB Serial Device converter now attached to ttyUSB0
+2024-05-08T21:29:22+0100 grblpi5 kernel: usb 3-1: Product: FT230X Basic UART
+2024-05-08T21:29:24+0100 grblpi5 kernel: usb 3-1: FTDI USB Serial Device converter now attached to ttyUSB0

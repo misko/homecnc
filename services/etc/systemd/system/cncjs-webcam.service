@@ -1,0 +1,13 @@
+[Unit]
+Description=USB webcam MJPEG feed for CNCjs
+
+[Service]
+DynamicUser=yes
+SupplementaryGroups=video
+ExecStart=/usr/bin/ustreamer --device=/dev/v4l/by-id/usb-Innomaker_Innomaker-U20CAM-1080p-S1_SN0001-video-index0 --host=127.0.0.1 --port=8003 --format=JPEG --encoder=HW --resolution=1280x720 --desired-fps=15 --slowdown
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

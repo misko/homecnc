@@ -1,0 +1,10 @@
+# Preserve captures and patches byte-for-byte in cross-platform checkouts.
+evidence/** -text -whitespace
+*.conf -text
+*.patch -text -whitespace
+*.hex -text -whitespace
+*.bin binary
+*.zip binary
+*.pdf binary
+*.odt binary
+references/licenses/** -text -whitespace

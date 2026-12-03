@@ -1,0 +1,65 @@
+
+avrdude: Version 7.1
+         Copyright the AVRDUDE authors;
+         see https://github.com/avrdudes/avrdude/blob/main/AUTHORS
+
+         System wide configuration file is /tmp/ox-v8-450.PymRvHfp/pkg/etc/avrdude.conf
+         User configuration file is /home/pi/.avrduderc
+         User configuration file does not exist or is not a regular file, skipping
+
+         Using Port                    : /dev/serial/by-id/usb-FTDI_FT230X_Basic_UART_DN00W958-if00-port0
+         Using Programmer              : avr109
+         Overriding Baud Rate          : 115200
+         AVR Part                      : ATxmega192A3
+         RESET disposition             : dedicated
+         RETRY pulse                   : SCK
+         Serial program mode           : yes
+         Parallel program mode         : yes
+         Memory Detail                 :
+
+                                           Block Poll               Page                       Polled
+           Memory Type Alias    Mode Delay Size  Indx Paged  Size   Size #Pages MinW  MaxW   ReadBack
+           ----------- -------- ---- ----- ----- ---- ------ ------ ---- ------ ----- ----- ---------
+           fuse1                   0     0     0    0 no          1    1      0     0     0 0x00 0x00
+           fuse2                   0     0     0    0 no          1    1      0     0     0 0x00 0x00
+           fuse4                   0     0     0    0 no          1    1      0     0     0 0x00 0x00
+           fuse5                   0     0     0    0 no          1    1      0     0     0 0x00 0x00
+           lock                    0     0     0    0 no          1    1      0     0     0 0x00 0x00
+           signature               0     0     0    0 no          3    1      0     0     0 0x00 0x00
+           prodsig                 0     0     0    0 no         50   50      0     0     0 0x00 0x00
+           data                    0     0     0    0 no          0    1      0     0     0 0x00 0x00
+           eeprom                  0     0     0    0 no       2048   32      0     0     0 0x00 0x00
+           flash                   0     0     0    0 no     204800  512      0     0     0 0x00 0x00
+           application             0     0     0    0 no     196608  512      0     0     0 0x00 0x00
+           apptable                0     0     0    0 no       8192  512      0     0     0 0x00 0x00
+           boot                    0     0     0    0 no       8192  512      0     0     0 0x00 0x00
+           usersig                 0     0     0    0 no        512  512      0     0     0 0x00 0x00
+           fuse0                   0     0     0    0 no          1    1      0     0     0 0x00 0x00
+
+         Programmer Type : butterfly
+         Description     : Atmel for bootloader using AppNote AVR109
+
+connecting to programmer: .
+Programmer id    = XBoot++; type = S
+Software version = 1.7; no hardware version given
+programmer supports auto addr increment
+programmer supports buffered memory access with buffersize=512 bytes
+avrdude: devcode selected: 0x7b
+avrdude: AVR device initialized and ready to accept instructions
+avrdude: device signature = 0x1e9744 (probably x192a3)
+avrdude: reading input file tinyg-450.06.hex for flash
+         with 170568 bytes in 1 section within [0, 0x29a47]
+         using 334 pages and 440 pad bytes
+avrdude: writing 170568 bytes flash ...
+
+Writing | ################################################## | 100% 26.83s
+
+avrdude: 170568 bytes of flash written
+avrdude: verifying flash memory against tinyg-450.06.hex
+
+Reading | ################################################## | 100% 25.42s
+
+avrdude: 170568 bytes of flash verified
+
+avrdude done.  Thank you.
+

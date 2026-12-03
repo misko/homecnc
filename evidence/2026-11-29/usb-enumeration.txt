@@ -1,0 +1,2 @@
+2024-05-08T21:29:22+0100 grblpi5 kernel: usb 3-1: Product: FT230X Basic UART
+2024-05-08T21:29:24+0100 grblpi5 kernel: usb 3-1: FTDI USB Serial Device converter now attached to ttyUSB0
